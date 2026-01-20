@@ -1,0 +1,84 @@
+========================================
+Name          : Polo Shirt
+Product Type  : T-Shirt
+Product Code  : #789
+Gender        : Male
+Size          : L
+Fabric        : Cotton, Polyester, 
+Color         : Black
+Price         : 500
+Quantity      : 4
+========================================
+
+========================================
+Name          : Polo Shirt
+Product Type  : T-Shirt
+Product Code  : #789
+Gender        : Male
+Size          : L
+Fabric        : Cotton, Polyester, 
+Color         : Black
+Price         : 500
+Quantity      : 4
+========================================
+
+========================================
+Name          : Polo Shirt
+Product Type  : T-Shirt
+Product Code  : #789
+Gender        : Male
+Size          : L
+Fabric        : Cotton, Polyester, 
+Color         : Black
+Price         : 500
+Quantity      : 4
+========================================
+
+========================================
+Name          : Polo Shirt
+Product Type  : T-Shirt
+Product Code  : #908
+Gender        : Male
+Size          : L
+Fabric        : Cotton, Polyester, 
+Color         : Black
+Price         : 500
+Quantity      : 6
+========================================
+
+========================================
+Name          : Jeans Pants
+Product Type  : Pants
+Product Code  : 891
+Gender        : Female
+Size          : XL
+Fabric        : Cotton, Demin, 
+Color         : Gray
+Price         : 1000
+Quantity      : 3
+========================================
+
+========================================
+Name          : Shirt
+Product Type  : Formal 
+Product Code  : 8787
+Gender        : Female
+Size          : M
+Fabric        : Silk, Linen, Satin, 
+Color         : White
+Price         : 1500
+Quantity      : 7
+========================================
+
+========================================
+Name          :   Jacket
+Product Type  : Demin Jacket
+Product Code  : #5767
+Gender        : Male
+Size          : XXL
+Fabric        : Demin, 
+Color         : Gray
+Price         : 5000
+Quantity      : 10
+========================================
+
