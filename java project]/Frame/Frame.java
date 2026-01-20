@@ -27,7 +27,6 @@ private Color c1,c2,c3;
 private JButton btnPlus,btnMinus,btnAdd,btnShowPassword,btnSubmit;
 private boolean isPasswordVisible = false;
 private int quantity = 1;
-private JTextArea ta;
 private JLabel qtyLabel;
 private JTable table;
 private DefaultTableModel tableModel;
@@ -461,5 +460,6 @@ private void loadProductToTable()
 }
 
 }
+
 
    
